@@ -3,8 +3,9 @@ Maybe I'll add a list of some ideas I've had so that there is a higher chance th
 Another benefit of writing more of this down publically is that it clears up room for me to come up with more ideas.
 
 
-## Auto generator ##
-(Currently, developing this thought a bit more first)
+## Auto generator [2015-08-16] ##
+Idea: Java program to auto-generate random Java programs. Just define the input possibilities and let the auto-generator figure out the rules. Provide it simple goals in the beginning (like output "5"?). Make sure that it can learn from previous tries and crashes. Also, create a log of what programs it has tried (perhaps don't need to collect all of them though). Perhaps allow detection of when crashes would occur so that it's faster? Currently, thinking nah, because it would have to be programmed in. We would want fewest inputs as possible for it to learn, right?
+Java optional.
 
 
 ## The always max-compressed file [2015-08-16] ##
